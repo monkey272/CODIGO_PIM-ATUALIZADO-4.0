@@ -1,0 +1,38 @@
+{
+    "leite": {
+        "nome": "leite jussara",
+        "quantidade": 4,
+        "local": "Prateleira A3",
+        "unidade": "litros"
+    },
+    "1234": {
+        "nome": "AMIDO DE MILHO",
+        "quantidade": 5,
+        "local": "C5",
+        "unidade": "KG"
+    },
+    "1234567": {
+        "nome": "ARROZ",
+        "quantidade": 8,
+        "local": "A7",
+        "unidade": "kg"
+    },
+    "1020": {
+        "nome": "Feijao",
+        "quantidade": 7,
+        "local": "A5",
+        "unidade": "3"
+    },
+    "3110": {
+        "nome": "polo wear",
+        "quantidade": 52,
+        "local": "D1",
+        "unidade": "unidade"
+    },
+    "5678": {
+        "nome": "ARROZ",
+        "quantidade": 25,
+        "local": "A2",
+        "unidade": "kg"
+    }
+}

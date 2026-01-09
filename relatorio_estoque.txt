@@ -1,0 +1,8 @@
+📋 Relatório de Estoque
+
+Código: leite | Nome: leite jussara | Quantidade: 4 litros | Local: Prateleira A3
+Código: 1234 | Nome: AMIDO DE MILHO | Quantidade: 5 KG | Local: C5
+Código: 1234567 | Nome: ARROZ | Quantidade: 4 kg | Local: A7
+Código: 1020 | Nome: Feijao | Quantidade: 7 3 | Local: A5
+Código: 3110 | Nome: polo wear | Quantidade: 52 unidade | Local: D1
+Código: 5678 | Nome: ARROZ | Quantidade: 25 kg | Local: A2
